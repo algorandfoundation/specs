@@ -3,7 +3,7 @@ exclude: '(^|/)(_archive|scripts|theme)(/|$)'
 
 repos:
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: 00decccf03213899f244ba4c8ca3b840016a20d2  # frozen: v0.3.9
+    rev: 41248d959194449c675ba0507e4c1d22fb8f7084  # frozen: v0.4.5
     hooks:
       - id: rumdl
         files: '^(src/.*\.md|README\.md|CONTRIBUTING\.md|AGENTS\.md)'
